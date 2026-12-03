@@ -86,6 +86,13 @@ plugins:
         - assets/javascripts/extra.js
       minify_inline_js: true
       minify_inline_css: true
+  - git-revision-date-localized:
+      type: date
+      timezone: Asia/Shanghai
+      locale: zh_CN
+      exclude:
+        - index.md
+        - blog/*
 
 # Additional configuration
 extra:
